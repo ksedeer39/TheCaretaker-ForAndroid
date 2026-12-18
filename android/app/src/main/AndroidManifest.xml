@@ -13,11 +13,11 @@
 
         <!-- Без Java-коду: стандартна NativeActivity запускає libmain.so -->
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name="android.app.NativeActivity"
             android:configChanges="orientation|keyboardHidden|keyboard|screenSize|screenLayout|smallestScreenSize|uiMode|density|navigation"
             android:exported="true"
-            android:launchMode="singleTask"
-            android:screenOrientation="${orientation}">
+            android:launchMode="singleTask">
             <meta-data android:name="android.app.lib_name" android:value="main" />
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
