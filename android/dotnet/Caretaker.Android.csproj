@@ -36,5 +36,8 @@
     <!-- та сама версія, що й у ПК-проєкті (game/HorrorGame.csproj) -->
     <PackageReference Include="Raylib-cs" Version="8.*" />
   </ItemGroup>
+  <ItemGroup>
+    <LinkerArg Include="-Wl,--undefined-version" />
+  </ItemGroup>
 
 </Project>
