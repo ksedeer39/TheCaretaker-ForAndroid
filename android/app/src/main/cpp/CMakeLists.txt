@@ -24,5 +24,5 @@ target_compile_definitions(main PRIVATE PLATFORM_ANDROID GRAPHICS_API_OPENGL_ES3
 target_compile_options(main PRIVATE -w -ffunction-sections -fdata-sections)
 
 # -u ANativeActivity_onCreate: щоб лінкер не викинув точку входу NativeActivity
-set_target_properties(main PROPERTIES LINK_FLAGS "-u ANativeActivity_onCreate -Wl,--gc-sections")
+set_target_properties(main PROPERTIES LINK_FLAGS "-u ANativeActivity_onCreate -Wl,--gc-sections -Wl,--wrap=fopen")
 target_link_libraries(main log android EGL GLESv3 OpenSLES dl m)
