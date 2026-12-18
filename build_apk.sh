@@ -58,6 +58,7 @@ python3 "$ROOT/tools/sync_assets.py"
 say "3/5  C# -> NativeAOT (linux-bionic-arm64)"
 rm -rf "$ROOT/build/dotnet"
 dotnet publish "$ROOT/android/dotnet/Caretaker.Android.csproj" -c Release -r linux-bionic-arm64 \
+  -p:PublishAotUsingRuntimePack=false \
   -p:CppCompilerAndLinker="$TOOLCHAIN/bin/aarch64-linux-android24-clang" \
   -p:SysRoot="$TOOLCHAIN/sysroot" \
   -p:ObjCopyName="$TOOLCHAIN/bin/llvm-objcopy" \
