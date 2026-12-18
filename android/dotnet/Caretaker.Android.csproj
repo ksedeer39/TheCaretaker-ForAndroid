@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Збирає ТІ САМІ C#-файли гри (../../game/*.cs) у нативну бібліотеку для Android (NativeAOT, linux-bionic-arm64).
+    Запускати лише на Linux / WSL2 / GitHub Actions (див. build_apk.sh). Вручну:
+      dotnet publish -c Release -r linux-bionic-arm64 -p:CppCompilerAndLinker=<ndk>/.../aarch64-linux-android24-clang -p:SysRoot=<ndk>/.../sysroot
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AssemblyName>caretaker</AssemblyName>
+    <RootNamespace>StealthHorror</RootNamespace>
+    <RuntimeIdentifier>linux-bionic-arm64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishAot>true</PublishAot>
+    <NativeLib>Shared</NativeLib>
+    <DisableUnsupportedError>true</DisableUnsupportedError>
+    <StripSymbols>true</StripSymbols>
+
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <IlcOptimizationPreference>Speed</IlcOptimizationPreference>
+    <DefineConstants>$(DefineConstants);ANDROID</DefineConstants>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>$(NoWarn);CS8600;CS8601;CS8602;CS8603;CS8604;CS8618;CS8625;CS0649;CS0169;CS0414;IL2026;IL3050;IL2075;IL2072;IL3053</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../../game/*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- та сама версія, що й у ПК-проєкті (game/HorrorGame.csproj) -->
+    <PackageReference Include="Raylib-cs" Version="8.*" />
+  </ItemGroup>
+
+</Project>

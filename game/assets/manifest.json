@@ -1,0 +1,884 @@
+[
+  {
+    "file": "caretaker.glb",
+    "size_blender_xyz": [
+      0.74,
+      0.93,
+      1.81
+    ],
+    "size_raylib_xyz": [
+      0.74,
+      1.81,
+      0.93
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "hammer.glb",
+    "size_blender_xyz": [
+      0.222,
+      0.05,
+      0.379
+    ],
+    "size_raylib_xyz": [
+      0.222,
+      0.379,
+      0.05
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "cutting_pliers.glb",
+    "size_blender_xyz": [
+      0.093,
+      0.026,
+      0.218
+    ],
+    "size_raylib_xyz": [
+      0.093,
+      0.218,
+      0.026
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "master_key.glb",
+    "size_blender_xyz": [
+      0.064,
+      0.02,
+      0.199
+    ],
+    "size_raylib_xyz": [
+      0.064,
+      0.199,
+      0.02
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "safe_key.glb",
+    "size_blender_xyz": [
+      0.043,
+      0.012,
+      0.13
+    ],
+    "size_raylib_xyz": [
+      0.043,
+      0.13,
+      0.012
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "screwdriver.glb",
+    "size_blender_xyz": [
+      0.028,
+      0.032,
+      0.268
+    ],
+    "size_raylib_xyz": [
+      0.028,
+      0.268,
+      0.032
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "cogwheels.glb",
+    "size_blender_xyz": [
+      0.271,
+      0.242,
+      0.027
+    ],
+    "size_raylib_xyz": [
+      0.271,
+      0.027,
+      0.242
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "melon.glb",
+    "size_blender_xyz": [
+      0.4,
+      0.4,
+      0.412
+    ],
+    "size_raylib_xyz": [
+      0.4,
+      0.412,
+      0.4
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "teddy.glb",
+    "size_blender_xyz": [
+      0.367,
+      0.31,
+      0.452
+    ],
+    "size_raylib_xyz": [
+      0.367,
+      0.452,
+      0.31
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "bear_trap.glb",
+    "size_blender_xyz": [
+      0.431,
+      0.576,
+      0.08
+    ],
+    "size_raylib_xyz": [
+      0.431,
+      0.08,
+      0.576
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "bed.glb",
+    "size_blender_xyz": [
+      1.11,
+      2.0,
+      0.925
+    ],
+    "size_raylib_xyz": [
+      1.11,
+      0.925,
+      2.0
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "wardrobe_body.glb",
+    "size_blender_xyz": [
+      1.2,
+      0.55,
+      2.0
+    ],
+    "size_raylib_xyz": [
+      1.2,
+      2.0,
+      0.55
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "wardrobe_door_l.glb",
+    "size_blender_xyz": [
+      0.58,
+      0.06,
+      1.88
+    ],
+    "size_raylib_xyz": [
+      0.58,
+      1.88,
+      0.06
+    ],
+    "origin_world_blender": [
+      0.6,
+      -0.275,
+      0.0
+    ]
+  },
+  {
+    "file": "wardrobe_door_r.glb",
+    "size_blender_xyz": [
+      0.58,
+      0.06,
+      1.88
+    ],
+    "size_raylib_xyz": [
+      0.58,
+      1.88,
+      0.06
+    ],
+    "origin_world_blender": [
+      -0.6,
+      -0.275,
+      0.0
+    ]
+  },
+  {
+    "file": "chest_body.glb",
+    "size_blender_xyz": [
+      0.9,
+      0.53,
+      0.44
+    ],
+    "size_raylib_xyz": [
+      0.9,
+      0.44,
+      0.53
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "chest_lid.glb",
+    "size_blender_xyz": [
+      0.92,
+      0.92,
+      0.476
+    ],
+    "size_raylib_xyz": [
+      0.92,
+      0.476,
+      0.92
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.25,
+      0.42
+    ]
+  },
+  {
+    "file": "safe_body.glb",
+    "size_blender_xyz": [
+      0.6,
+      0.5,
+      0.7
+    ],
+    "size_raylib_xyz": [
+      0.6,
+      0.7,
+      0.5
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "safe_door.glb",
+    "size_blender_xyz": [
+      0.56,
+      0.085,
+      0.62
+    ],
+    "size_raylib_xyz": [
+      0.56,
+      0.62,
+      0.085
+    ],
+    "origin_world_blender": [
+      -0.27,
+      -0.25,
+      0.0
+    ]
+  },
+  {
+    "file": "frontdoor_frame.glb",
+    "size_blender_xyz": [
+      1.85,
+      0.22,
+      2.35
+    ],
+    "size_raylib_xyz": [
+      1.85,
+      2.35,
+      0.22
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "frontdoor_leaf.glb",
+    "size_blender_xyz": [
+      1.56,
+      0.149,
+      2.18
+    ],
+    "size_raylib_xyz": [
+      1.56,
+      2.18,
+      0.149
+    ],
+    "origin_world_blender": [
+      -0.78,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "frontdoor_lock_boards.glb",
+    "size_blender_xyz": [
+      1.905,
+      0.062,
+      1.587
+    ],
+    "size_raylib_xyz": [
+      1.905,
+      1.587,
+      0.062
+    ],
+    "origin_world_blender": [
+      0.0,
+      -0.075,
+      1.1
+    ]
+  },
+  {
+    "file": "frontdoor_lock_padlock.glb",
+    "size_blender_xyz": [
+      0.11,
+      0.084,
+      0.29
+    ],
+    "size_raylib_xyz": [
+      0.11,
+      0.29,
+      0.084
+    ],
+    "origin_world_blender": [
+      0.45,
+      -0.09,
+      0.55
+    ]
+  },
+  {
+    "file": "frontdoor_lock_code.glb",
+    "size_blender_xyz": [
+      0.22,
+      0.06,
+      0.32
+    ],
+    "size_raylib_xyz": [
+      0.22,
+      0.32,
+      0.06
+    ],
+    "origin_world_blender": [
+      -0.45,
+      -0.09,
+      1.4
+    ]
+  },
+  {
+    "file": "frontdoor_lock_wires.glb",
+    "size_blender_xyz": [
+      1.603,
+      0.06,
+      0.237
+    ],
+    "size_raylib_xyz": [
+      1.603,
+      0.237,
+      0.06
+    ],
+    "origin_world_blender": [
+      0.0,
+      -0.07,
+      2.0
+    ]
+  },
+  {
+    "file": "frontdoor_lock_keyhole.glb",
+    "size_blender_xyz": [
+      0.16,
+      0.051,
+      0.24
+    ],
+    "size_raylib_xyz": [
+      0.16,
+      0.24,
+      0.051
+    ],
+    "origin_world_blender": [
+      0.55,
+      -0.08,
+      1.1
+    ]
+  },
+  {
+    "file": "prop_nightstand.glb",
+    "size_blender_xyz": [
+      0.5,
+      0.47,
+      0.6
+    ],
+    "size_raylib_xyz": [
+      0.5,
+      0.6,
+      0.47
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_sink.glb",
+    "size_blender_xyz": [
+      0.6,
+      0.5,
+      1.08
+    ],
+    "size_raylib_xyz": [
+      0.6,
+      1.08,
+      0.5
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_shelf_bath.glb",
+    "size_blender_xyz": [
+      0.31,
+      1.0,
+      1.4
+    ],
+    "size_raylib_xyz": [
+      0.31,
+      1.4,
+      1.0
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_shelf_side.glb",
+    "size_blender_xyz": [
+      0.41,
+      2.0,
+      2.099
+    ],
+    "size_raylib_xyz": [
+      0.41,
+      2.099,
+      2.0
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_bathtub.glb",
+    "size_blender_xyz": [
+      0.8,
+      1.9,
+      0.797
+    ],
+    "size_raylib_xyz": [
+      0.8,
+      0.797,
+      1.9
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_crib.glb",
+    "size_blender_xyz": [
+      0.69,
+      1.29,
+      0.9
+    ],
+    "size_raylib_xyz": [
+      0.69,
+      0.9,
+      1.29
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_fireplace.glb",
+    "size_blender_xyz": [
+      1.64,
+      0.74,
+      1.54
+    ],
+    "size_raylib_xyz": [
+      1.64,
+      1.54,
+      0.74
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_piano.glb",
+    "size_blender_xyz": [
+      1.52,
+      0.61,
+      1.33
+    ],
+    "size_raylib_xyz": [
+      1.52,
+      1.33,
+      0.61
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_sofa.glb",
+    "size_blender_xyz": [
+      2.0,
+      0.9,
+      0.83
+    ],
+    "size_raylib_xyz": [
+      2.0,
+      0.83,
+      0.9
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_table.glb",
+    "size_blender_xyz": [
+      1.1,
+      2.8,
+      1.12
+    ],
+    "size_raylib_xyz": [
+      1.1,
+      1.12,
+      2.8
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_counter.glb",
+    "size_blender_xyz": [
+      3.04,
+      0.637,
+      1.23
+    ],
+    "size_raylib_xyz": [
+      3.04,
+      1.23,
+      0.637
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_microwave.glb",
+    "size_blender_xyz": [
+      0.45,
+      0.38,
+      0.3
+    ],
+    "size_raylib_xyz": [
+      0.45,
+      0.3,
+      0.38
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_fridge.glb",
+    "size_blender_xyz": [
+      0.7,
+      0.755,
+      1.8
+    ],
+    "size_raylib_xyz": [
+      0.7,
+      1.8,
+      0.755
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_clock.glb",
+    "size_blender_xyz": [
+      0.44,
+      0.331,
+      2.0
+    ],
+    "size_raylib_xyz": [
+      0.44,
+      2.0,
+      0.331
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_furnace.glb",
+    "size_blender_xyz": [
+      1.2,
+      1.26,
+      1.847
+    ],
+    "size_raylib_xyz": [
+      1.2,
+      1.847,
+      1.26
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_car.glb",
+    "size_blender_xyz": [
+      2.06,
+      4.257,
+      1.405
+    ],
+    "size_raylib_xyz": [
+      2.06,
+      1.405,
+      4.257
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_workbench.glb",
+    "size_blender_xyz": [
+      2.4,
+      0.722,
+      1.65
+    ],
+    "size_raylib_xyz": [
+      2.4,
+      1.65,
+      0.722
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_sauna_bench.glb",
+    "size_blender_xyz": [
+      1.6,
+      0.623,
+      0.93
+    ],
+    "size_raylib_xyz": [
+      1.6,
+      0.93,
+      0.623
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_crossbow_table.glb",
+    "size_blender_xyz": [
+      1.2,
+      0.7,
+      0.94
+    ],
+    "size_raylib_xyz": [
+      1.2,
+      0.94,
+      0.7
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_guillotine.glb",
+    "size_blender_xyz": [
+      1.0,
+      1.4,
+      2.45
+    ],
+    "size_raylib_xyz": [
+      1.0,
+      2.45,
+      1.4
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_raven_cage.glb",
+    "size_blender_xyz": [
+      0.886,
+      0.9,
+      1.649
+    ],
+    "size_raylib_xyz": [
+      0.886,
+      1.649,
+      0.9
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_crate.glb",
+    "size_blender_xyz": [
+      1.06,
+      1.06,
+      1.0
+    ],
+    "size_raylib_xyz": [
+      1.06,
+      1.0,
+      1.06
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_well.glb",
+    "size_blender_xyz": [
+      1.9,
+      1.867,
+      2.461
+    ],
+    "size_raylib_xyz": [
+      1.9,
+      2.461,
+      1.867
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "prop_hatch.glb",
+    "size_blender_xyz": [
+      1.02,
+      1.02,
+      0.07
+    ],
+    "size_raylib_xyz": [
+      1.02,
+      0.07,
+      1.02
+    ],
+    "origin_world_blender": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]
