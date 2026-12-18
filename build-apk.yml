@@ -1,0 +1,40 @@
+name: Build Android APK
+
+# Найпростіший шлях без налаштування середовища: завантаж цю папку в GitHub-репозиторій,
+# відкрий вкладку Actions -> "Build Android APK" -> Run workflow, і за ~10-15 хв забери TheCaretaker.apk з Artifacts.
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.7
+
+      - name: NativeAOT prerequisites
+        run: sudo apt-get update && sudo apt-get install -y clang lld zlib1g-dev
+
+      - name: Build APK
+        env:
+          ANDROID_NDK_HOME: ${{ env.ANDROID_NDK_LATEST_HOME }}
+        run: bash build_apk.sh release
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TheCaretaker-apk
+          path: dist/TheCaretaker.apk
