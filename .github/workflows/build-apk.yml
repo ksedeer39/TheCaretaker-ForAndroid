@@ -1,7 +1,5 @@
 name: Build Android APK
 
-# Найпростіший шлях без налаштування середовища: завантаж цю папку в GitHub-репозиторій,
-# відкрий вкладку Actions -> "Build Android APK" -> Run workflow, і за ~10-15 хв забери TheCaretaker.apk з Artifacts.
 on:
   workflow_dispatch:
   push:
@@ -10,8 +8,7 @@ on:
 jobs:
   apk:
     runs-on: ubuntu-24.04
-    steps:name: Build Android APK
-
+    steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-dotnet@v4
