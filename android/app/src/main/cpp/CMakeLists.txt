@@ -19,7 +19,7 @@ add_library(main SHARED
     "${GLUE}/android_native_app_glue.c"
     ${RL_SRC})
 
-target_include_directories(main PRIVATE "${RL}" "${RL}/external" "${GLUE}")
+target_include_directories(main PRIVATE "${RL}" " "${GLUE}")
 target_compile_definitions(main PRIVATE PLATFORM_ANDROID GRAPHICS_API_OPENGL_ES3)
 target_compile_options(main PRIVATE -w -ffunction-sections -fdata-sections)
 
